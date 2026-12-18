@@ -1,0 +1,67 @@
+export const BUYING_GUIDES = [
+  {
+    id: 'guide-smartphone',
+    title: 'Choosing a Smartphone',
+    subtitle: 'Display comfort, storage headroom and daily camera practicality',
+    points: [
+      { label: 'Display size', detail: 'Balance compact one-handed reach (6.1–6.2") against larger screens for media and reading.' },
+      { label: 'Storage', detail: 'Consider how many photos, offline media files and apps you plan to store locally.' },
+      { label: 'Memory', detail: 'Adequate RAM helps keep multiple everyday apps responsive without frequent reloads.' },
+      { label: 'Camera requirements', detail: 'Look at practical everyday clarity and low-light usability rather than megapixel count alone.' },
+      { label: 'Battery capacity', detail: 'Capacity figures (mAh) offer general context; real endurance varies by screen brightness and usage.' },
+      { label: 'Software support', detail: 'Check manufacturer update policies for security patches and operating system longevity.' },
+      { label: 'Intended usage', detail: 'Match the device tier to communication, study, photography or mobile productivity needs.' },
+    ],
+  },
+  {
+    id: 'guide-laptop',
+    title: 'Choosing a Laptop',
+    subtitle: 'Matching memory, portability and display clarity to your daily tasks',
+    points: [
+      { label: 'Intended workload', detail: 'Separate light browsing and documents from heavier creative, coding or multitasking workflows.' },
+      { label: 'Processor requirements', detail: 'Select a processor class appropriate for responsiveness, quiet thermals and longevity.' },
+      { label: 'RAM', detail: '8 GB suits basic everyday work; 16 GB or more provides comfortable headroom for multitasking.' },
+      { label: 'Storage', detail: 'Solid-state drives (SSD) offer noticeably faster boot and file access than older mechanical drives.' },
+      { label: 'Display', detail: 'Look for crisp resolution, matte anti-glare coatings and comfortable brightness for your workspace.' },
+      { label: 'Portability', detail: '13–14 inch models suit frequent commuting; 15–16 inch models offer wider desk canvases.' },
+      { label: 'Battery endurance', detail: 'Review manufacturer estimates with the understanding that screen brightness and tasks affect runtime.' },
+    ],
+  },
+  {
+    id: 'guide-tv',
+    title: 'Choosing a Smart TV',
+    subtitle: 'Room proportions, panel technology and living room acoustics',
+    points: [
+      { label: 'Room size', detail: 'Measure seating distance so the screen size fills your view comfortably without visual strain.' },
+      { label: 'Viewing preferences', detail: 'Bright sunlit living rooms benefit from higher peak brightness and reduced reflections.' },
+      { label: 'Screen resolution', detail: '4K UHD panels provide sharp detail on 43-inch to 65-inch and larger screens.' },
+      { label: 'Display technology', detail: 'Compare panel contrast, viewing angles and colour accuracy in person where possible.' },
+      { label: 'Audio requirements', detail: 'Slim TV frames often benefit from pairing with an external soundbar for clear dialogue.' },
+      { label: 'Connectivity', detail: 'Verify sufficient HDMI inputs (including eARC) for consoles, set-top boxes and audio gear.' },
+    ],
+  },
+  {
+    id: 'guide-fridge',
+    title: 'Choosing a Refrigerator',
+    subtitle: 'Kitchen dimensions, capacity planning and interior flexibility',
+    points: [
+      { label: 'Household requirements', detail: 'Estimate fresh produce, dairy and frozen storage habits based on household size.' },
+      { label: 'Capacity', detail: 'Single-door designs suit compact homes; 300 L+ double-door models serve larger families.' },
+      { label: 'Kitchen dimensions', detail: 'Measure doorway width, alcove depth and door-swing clearance before choosing a unit.' },
+      { label: 'Storage organisation', detail: 'Adjustable shelves, wide door bins and dedicated crisper drawers improve daily access.' },
+      { label: 'Verified energy information', detail: 'Always inspect official, verified government energy labels on the physical appliance.' },
+    ],
+  },
+  {
+    id: 'guide-washer',
+    title: 'Choosing a Washing Machine',
+    subtitle: 'Laundry volume, installation space and practical fabric care',
+    points: [
+      { label: 'Household laundry requirements', detail: 'Match drum capacity (e.g., 6–10 kg) to weekly wash frequency and bedding loads.' },
+      { label: 'Capacity', detail: 'Avoid overloading drums so water and detergent circulate evenly around garments.' },
+      { label: 'Installation space', detail: 'Confirm water inlet pressure, drain outlet placement and front or top opening clearance.' },
+      { label: 'Wash functions', detail: 'Look for clear, practical everyday cycles for cottons, synthetics and delicates.' },
+      { label: 'Manufacturer care and maintenance guidance', detail: 'Follow official drum-cleaning schedules and filter checks for long-term reliability.' },
+    ],
+  },
+];

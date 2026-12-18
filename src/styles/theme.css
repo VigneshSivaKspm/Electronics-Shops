@@ -1,0 +1,127 @@
+:root {
+  /* LEO Electronics Design System Tokens */
+  --leo-primary: #2855F6;
+  --leo-primary-hover: #1E44D4;
+  --leo-secondary: #171B24;
+  --leo-accent: #C9F36B;
+  --leo-dark-bg: #0D1118;
+  --leo-main-bg: #F8F9FC;
+  --leo-secondary-bg: #EDF1F7;
+  --leo-decorative-bg: #E3EAFC;
+  --leo-text-primary: #171C27;
+  --leo-text-secondary: #687386;
+  --leo-border: #DCE2EC;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Mandatory Developer Credit Gradient — independent of LEO brand palette */
+  --developer-credit-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  /* Layout Tokens */
+  --leo-max-width: 1440px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--leo-text-primary);
+    background-color: var(--leo-main-bg);
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--leo-text-primary);
+    background-color: var(--leo-main-bg);
+    overflow-x: clip;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Subtle technical grid pattern */
+.leo-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(220, 226, 236, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 226, 236, 0.45) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.leo-tech-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Container & Section Spacing */
+.leo-container {
+  max-width: var(--leo-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 3vw, 2.5rem);
+  padding-right: clamp(1rem, 3vw, 2.5rem);
+}
+
+.leo-section {
+  padding-top: clamp(3.5rem, 6vw, 6.75rem);
+  padding-bottom: clamp(3.5rem, 6vw, 6.75rem);
+}
+
+/* Accessible Focus Rings */
+.leo-focus:focus-visible {
+  outline: 2px solid var(--leo-primary);
+  outline-offset: 3px;
+}
+
+.leo-focus-dark:focus-visible {
+  outline: 2px solid var(--leo-accent);
+  outline-offset: 3px;
+}
+
+/* Developer Credit Gradient Link */
+.developer-credit-link {
+  color: #22C8F4;
+  background-image: var(--developer-credit-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: filter 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+.developer-credit-link:hover {
+  filter: brightness(1.12);
+}
+
+.developer-credit-link:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
